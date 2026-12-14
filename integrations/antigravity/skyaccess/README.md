@@ -7,7 +7,7 @@ SkyAccess is the world's largest empty leg marketplace by listing volume. This p
 - `plugin.json`: the Antigravity plugin manifest. Antigravity accepts only `name` and `description` in it.
 - `mcp_config.json`: the remote MCP server. Antigravity reads remote servers from `serverUrl`, not `url` or `httpUrl`.
 
-This plugin lives in its own folder because `plugins/skyaccess/plugin.json` is the Agent Plugins manifest for GitHub Copilot, which carries fields Antigravity rejects.
+This plugin lives in its own folder because `plugins/skyaccess-agent-plugins/plugin.json` is the Agent Plugins manifest for GitHub Copilot, which carries fields Antigravity rejects.
 
 ## Install
 

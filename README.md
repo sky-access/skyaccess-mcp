@@ -79,7 +79,7 @@ copilot plugin marketplace add sky-access/skyaccess-mcp
 copilot plugin install skyaccess@skyaccess
 ```
 
-This installs [`plugins/skyaccess`](plugins/skyaccess), which carries an [Agent Plugins](https://agent-plugins.org) `plugin.json` and `mcp.json` for Copilot next to the Claude Code manifests.
+This installs [`plugins/skyaccess`](plugins/skyaccess); Copilot CLI reads its Claude Code manifests (`.claude-plugin/plugin.json` and `.mcp.json`). The same plugin in the [Agent Plugins](https://agent-plugins.org) format is in [`plugins/skyaccess-agent-plugins`](plugins/skyaccess-agent-plugins), for clients that read only that format.
 
 ## Connection details
 
@@ -259,12 +259,12 @@ These files point each client at the hosted endpoint. None of them runs code.
 | `gemini-extension.json`, `GEMINI.md` | Gemini CLI extension (`gemini extensions install`) and the Gemini CLI extensions gallery |
 | `.claude-plugin/marketplace.json` | Claude Code plugin marketplace (`claude plugin marketplace add sky-access/skyaccess-mcp`) |
 | `plugins/skyaccess/` | The Claude Code plugin itself: `.claude-plugin/plugin.json`, `.mcp.json`, the `empty-legs` skill and its README |
-| `plugins/skyaccess/plugin.json`, `plugins/skyaccess/mcp.json` | The same plugin in the [Agent Plugins](https://agent-plugins.org) 1.0.0 format, for GitHub Copilot CLI, VS Code and the Awesome Copilot marketplace |
+| `plugins/skyaccess-agent-plugins/` | The same plugin in the [Agent Plugins](https://agent-plugins.org) 1.0.0 format (`plugin.json`, `mcp.json` and the `empty-legs` skill), kept out of `plugins/skyaccess` so the Claude directory's text check reads only the Claude Code manifests, for GitHub Copilot CLI, VS Code and the Awesome Copilot marketplace |
 | `powers/skyaccess/` | Kiro power in the Agent Plugins format: `plugin.json`, `mcp.json`, the `empty-legs` skill and its README |
 | `integrations/antigravity/skyaccess/` | Google Antigravity plugin: `plugin.json` (name and description only) and `mcp_config.json` (`serverUrl`) |
 | `integrations/dify/` | Source of the Dify tool plugin for the Dify Marketplace: the four read-only tools, packaged as a `.difypkg` |
 
-When the server version changes, bump `version` in `gemini-extension.json`, `plugins/skyaccess/.claude-plugin/plugin.json`, `plugins/skyaccess/plugin.json` and `powers/skyaccess/plugin.json` together. The Antigravity manifest has no version field. The Dify plugin has its own version in `integrations/dify/manifest.yaml`. Check the Claude Code files with `claude plugin validate .` and `claude plugin validate ./plugins/skyaccess`, and the Gemini extension with `gemini extensions validate .`.
+When the server version changes, bump `version` in `gemini-extension.json`, `plugins/skyaccess/.claude-plugin/plugin.json`, `plugins/skyaccess-agent-plugins/plugin.json` and `powers/skyaccess/plugin.json` together. The Antigravity manifest has no version field. The Dify plugin has its own version in `integrations/dify/manifest.yaml`. Check the Claude Code files with `claude plugin validate .` and `claude plugin validate ./plugins/skyaccess`, and the Gemini extension with `gemini extensions validate .`.
 
 ## License
 
