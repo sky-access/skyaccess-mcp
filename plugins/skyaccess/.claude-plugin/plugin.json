@@ -1,7 +1,7 @@
 {
   "name": "skyaccess",
   "displayName": "SkyAccess",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Private jet empty legs from SkyAccess: search 5,000+ live empty leg flights, get indicative charter price estimates and booking links through the hosted SkyAccess MCP server. No account or API key.",
   "author": {
     "name": "SkyAccess Inc.",
