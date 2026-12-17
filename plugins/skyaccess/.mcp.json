@@ -2,7 +2,7 @@
   "mcpServers": {
     "skyaccess": {
       "type": "http",
-      "url": "https://mcp.skyaccess.com/mcp"
+      "url": "https://mcp.skyaccess.com/app/mcp"
     }
   }
 }
